@@ -1,0 +1,75 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.904218487394959,
+        "y": 2.495386554621848
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.3637316618564626,
+        "y": 2.766727329697413
+      },
+      "isLocked": true,
+      "linkedName": "Right fuel pile"
+    },
+    {
+      "anchor": {
+        "x": 5.492337496573465,
+        "y": 0.6446109271523186
+      },
+      "prevControl": {
+        "x": 7.663491725510101,
+        "y": 1.0506476592813347
+      },
+      "nextControl": {
+        "x": 4.715830053829796,
+        "y": 0.4993929871628974
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.6107698675496689,
+        "y": 0.666390728476822
+      },
+      "prevControl": {
+        "x": 3.068210234188049,
+        "y": 0.6907695455990808
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "HP"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.7,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "HP",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -137.802
+  },
+  "useDefaultConstraints": true
+}

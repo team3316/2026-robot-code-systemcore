@@ -1,0 +1,107 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 8.821754966887418,
+        "y": 5.632185430463576
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 9.045962393738732,
+        "y": 5.8434186434686755
+      },
+      "isLocked": false,
+      "linkedName": "Left fuel pile after collect - Z4"
+    },
+    {
+      "anchor": {
+        "x": 7.384288079470199,
+        "y": 7.43990894039735
+      },
+      "prevControl": {
+        "x": 9.009780678287061,
+        "y": 7.502339557166758
+      },
+      "nextControl": {
+        "x": 7.050293033214693,
+        "y": 7.427081126385256
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.5728228476821196,
+        "y": 7.43990894039735
+      },
+      "prevControl": {
+        "x": 4.186443976743849,
+        "y": 7.49020575425487
+      },
+      "nextControl": {
+        "x": 3.1299668874172193,
+        "y": 7.403609271523178
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.6508112582781456,
+        "y": 6.880894039735099
+      },
+      "prevControl": {
+        "x": 3.0646274834437084,
+        "y": 7.156771523178808
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "shoot pos first cycle "
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 2.0,
+      "rotationDegrees": 0.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 1.4979452054794664,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": -55.33549411468666
+  },
+  "reversed": false,
+  "folder": "To shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -70.0744193418158
+  },
+  "useDefaultConstraints": true
+}

@@ -1,0 +1,63 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From start right trench to right fuel pile WIDE to shoot(b)"
+          }
+        },
+        {
+          "type": "sequential",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "Level robot"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "Static shoot command"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From shoot right bump to fuel WIDE to shoot right bump"
+          }
+        },
+        {
+          "type": "sequential",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "Level robot"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "Static shoot command"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z1",
+  "choreoAuto": false
+}

@@ -1,0 +1,19 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From hub start to side climb left S3-Z3-C4"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z3",
+  "choreoAuto": false
+}

@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.995613445378153,
+        "y": 5.406932773109244
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.755208165493152,
+        "y": 5.338337573543862
+      },
+      "isLocked": false,
+      "linkedName": "Left fuel pile - Z4"
+    },
+    {
+      "anchor": {
+        "x": 1.2000512820512832,
+        "y": 5.035025641025641
+      },
+      "prevControl": {
+        "x": 0.7364572453344971,
+        "y": 4.911358076174401
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "shoot - S4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -33.0
+  },
+  "reversed": false,
+  "folder": "To shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -76.32869286780401
+  },
+  "useDefaultConstraints": true
+}

@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.6359159663865555,
+        "y": 4.035
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.3860776246159148,
+        "y": 4.043989047852615
+      },
+      "isLocked": true,
+      "linkedName": "Hub start Z3"
+    },
+    {
+      "anchor": {
+        "x": 1.0837692307692322,
+        "y": 4.883858974358975
+      },
+      "prevControl": {
+        "x": 0.8604811309686079,
+        "y": 4.996297510846366
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "Left climb - C4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "To climb",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

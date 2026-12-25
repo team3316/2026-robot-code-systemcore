@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.3652853018777413,
+        "y": 0.9923277737801528
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.2642773437500003,
+        "y": 0.7184530907346482
+      },
+      "isLocked": true,
+      "linkedName": "Shoot HP"
+    },
+    {
+      "anchor": {
+        "x": 0.6107698675496689,
+        "y": 0.666390728476822
+      },
+      "prevControl": {
+        "x": 0.9595357977009051,
+        "y": 0.6880948939732809
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "HP"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.7,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 500.0,
+    "maxAngularAcceleration": 800.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "HP",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 42.764274906823125
+  },
+  "useDefaultConstraints": false
+}

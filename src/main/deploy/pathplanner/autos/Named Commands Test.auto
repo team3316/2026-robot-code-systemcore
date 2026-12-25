@@ -1,0 +1,31 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From start right trench to HP"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Shoot drive to climb"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Auto climb command"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

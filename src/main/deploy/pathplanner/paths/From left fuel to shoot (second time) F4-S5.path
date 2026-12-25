@@ -1,0 +1,95 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.362284768211921,
+        "y": 5.545066225165563
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 4.794932495484648,
+        "y": 4.82358895243829
+      },
+      "isLocked": false,
+      "linkedName": "Next to hub from NZ after second collect - F3"
+    },
+    {
+      "anchor": {
+        "x": 7.497,
+        "y": 4.746
+      },
+      "prevControl": {
+        "x": 7.4597826512679335,
+        "y": 4.466883146160844
+      },
+      "nextControl": {
+        "x": 7.534217348732066,
+        "y": 5.025116853839157
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.318948675496689,
+        "y": 7.1132119205298014
+      },
+      "prevControl": {
+        "x": 8.507740594874097,
+        "y": 6.5950205710576
+      },
+      "nextControl": {
+        "x": 6.752673841059602,
+        "y": 7.360049668874171
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.565562913907285,
+        "y": 7.418129139072847
+      },
+      "prevControl": {
+        "x": 5.540264900662252,
+        "y": 7.381829470198674
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Left trench after first collect - Z5"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.5002946375957579,
+      "rotationDegrees": 64.85199239591562
+    },
+    {
+      "waypointRelativePos": 1.7554507955215266,
+      "rotationDegrees": 132.40464932472645
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 179.48383577023517
+  },
+  "reversed": false,
+  "folder": "To shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -138.81407483429035
+  },
+  "useDefaultConstraints": true
+}

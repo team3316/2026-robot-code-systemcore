@@ -1,0 +1,43 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From start right trench to HP"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 2.0
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From HP to shot right bump"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Auto climb command"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z1",
+  "choreoAuto": false
+}

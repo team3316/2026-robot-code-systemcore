@@ -1,0 +1,43 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From start trench left to fuel pile left Z5 - F4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From F4 to S5"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From left trench to NZ collect (second time) Z5-F3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z5",
+  "choreoAuto": false
+}

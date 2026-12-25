@@ -1,0 +1,107 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.375172004744959,
+        "y": 0.5651601423487547
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.7148113294648475,
+        "y": 0.6374951867082449
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.408731092436977,
+        "y": 1.1463193277310915
+      },
+      "prevControl": {
+        "x": 7.293121488889689,
+        "y": 0.8747196166959761
+      },
+      "nextControl": {
+        "x": 8.210390832187556,
+        "y": 3.029645167315736
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.904218487394959,
+        "y": 2.495386554621848
+      },
+      "prevControl": {
+        "x": 2.7712317151766275,
+        "y": 2.2562344400057572
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Right fuel pile"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.0,
+      "maxWaypointRelativePos": 2.0,
+      "constraints": {
+        "maxVelocity": 2.5,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Open intake command",
+      "waypointRelativePos": 0.4493421052631512,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Open intake command"
+        }
+      }
+    },
+    {
+      "name": "start intake",
+      "waypointRelativePos": 0.7986487896494162,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Set intake to intake(state) command"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.7,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": -137.802
+  },
+  "reversed": false,
+  "folder": "From trench right",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "useDefaultConstraints": false
+}

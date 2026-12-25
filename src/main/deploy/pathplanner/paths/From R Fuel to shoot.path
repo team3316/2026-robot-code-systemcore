@@ -1,0 +1,107 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.904218487394959,
+        "y": 2.495386554621848
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.1813862603664553,
+        "y": 2.56232357113272
+      },
+      "isLocked": false,
+      "linkedName": "Right fuel pile"
+    },
+    {
+      "anchor": {
+        "x": 7.011174377224199,
+        "y": 0.697267338267543
+      },
+      "prevControl": {
+        "x": 8.111050012601343,
+        "y": 0.759653702838976
+      },
+      "nextControl": {
+        "x": 6.298311894473032,
+        "y": 0.6568328588520936
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.2059665827165573,
+        "y": 0.697267338267543
+      },
+      "prevControl": {
+        "x": 3.689409287556604,
+        "y": 0.6874269175583313
+      },
+      "nextControl": {
+        "x": 2.9560183567972094,
+        "y": 0.7023550056869556
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.2059665827165573,
+        "y": 0.697267338267543
+      },
+      "prevControl": {
+        "x": 3.4559665827165573,
+        "y": 0.697267338267543
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 1.8432211073500957,
+      "rotationDegrees": 0.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 1.3024246139399023,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.0,
+    "maxAcceleration": 5.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 66.96175353620148
+  },
+  "reversed": false,
+  "folder": "From NZ",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -137.802
+  },
+  "useDefaultConstraints": false
+}

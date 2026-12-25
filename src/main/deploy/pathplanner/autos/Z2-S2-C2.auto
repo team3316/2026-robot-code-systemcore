@@ -1,0 +1,25 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From right bump to shoot Z2-S2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From shoot right bump to side climb right"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z2",
+  "choreoAuto": false
+}

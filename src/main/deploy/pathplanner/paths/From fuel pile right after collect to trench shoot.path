@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.653705128205129,
+        "y": 2.976833333333333
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.730200767294654,
+        "y": 2.7368591072836237
+      },
+      "isLocked": false,
+      "linkedName": "Right fuel pile after collect"
+    },
+    {
+      "anchor": {
+        "x": 7.386256410256412,
+        "y": 0.7791025641025646
+      },
+      "prevControl": {
+        "x": 7.74136027171435,
+        "y": 1.0692897221894442
+      },
+      "nextControl": {
+        "x": 6.591134254720306,
+        "y": 0.12933706254023536
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 4.07221794871795,
+        "y": 0.5349102564102577
+      },
+      "prevControl": {
+        "x": 3.8277568920114415,
+        "y": 0.5872437232736087
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "start right trench shoot"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "reversed": false,
+  "folder": "To shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "useDefaultConstraints": true
+}

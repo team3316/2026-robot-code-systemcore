@@ -1,0 +1,180 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.8976490066225167,
+        "y": 5.603145695364237
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.7894853409205886,
+        "y": 5.550396139482988
+      },
+      "isLocked": false,
+      "linkedName": "left bump"
+    },
+    {
+      "anchor": {
+        "x": 6.999511589403973,
+        "y": 5.608751788072184
+      },
+      "prevControl": {
+        "x": 6.24101491539714,
+        "y": 5.878481859575026
+      },
+      "nextControl": {
+        "x": 7.923592098253684,
+        "y": 5.280138215635913
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.999511589403973,
+        "y": 2.880670529801324
+      },
+      "prevControl": {
+        "x": 7.660992832355266,
+        "y": 2.85232133367484
+      },
+      "nextControl": {
+        "x": 5.983120860927151,
+        "y": 2.9242301324503304
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.0266804635761595,
+        "y": 5.356307947019867
+      },
+      "prevControl": {
+        "x": 6.260601011182358,
+        "y": 5.127269359947485
+      },
+      "nextControl": {
+        "x": 5.7580629139072865,
+        "y": 5.6193194039807945
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.8976490066225167,
+        "y": 5.603145695364237
+      },
+      "prevControl": {
+        "x": 4.306076158940397,
+        "y": 5.575759801331786
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "left bump"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.030053034767244,
+      "rotationDegrees": -45.0
+    },
+    {
+      "waypointRelativePos": 1.700058927519171,
+      "rotationDegrees": -123.12651059905973
+    },
+    {
+      "waypointRelativePos": 2.333357319078945,
+      "rotationDegrees": 98.3874803370181
+    },
+    {
+      "waypointRelativePos": 3.0288744843842297,
+      "rotationDegrees": -48.86
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Intaking",
+      "minWaypointRelativePos": 1.2739726027397331,
+      "maxWaypointRelativePos": 2.5671232876712318,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    },
+    {
+      "name": "bump",
+      "minWaypointRelativePos": 0,
+      "maxWaypointRelativePos": 0.5287671232876724,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 8.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Open intake command",
+      "waypointRelativePos": 0.0,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Open intake command"
+        }
+      }
+    },
+    {
+      "name": "Set intake to intake(state) command",
+      "waypointRelativePos": 0.6219178082191746,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Set intake to intake(state) command"
+        }
+      }
+    },
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 3.2,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.7,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": -41.648668932076234
+  },
+  "reversed": false,
+  "folder": "From bump left",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -41.648668932076234
+  },
+  "useDefaultConstraints": false
+}

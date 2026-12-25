@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.2000512820512832,
+        "y": 5.035025641025641
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.4798772638348874,
+        "y": 5.104554002809391
+      },
+      "isLocked": true,
+      "linkedName": "shoot - S4"
+    },
+    {
+      "anchor": {
+        "x": 1.0837692307692322,
+        "y": 4.883858974358975
+      },
+      "prevControl": {
+        "x": 0.8523150759129269,
+        "y": 4.978352223852013
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "Left climb - C4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "To climb",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -33.0
+  },
+  "useDefaultConstraints": true
+}

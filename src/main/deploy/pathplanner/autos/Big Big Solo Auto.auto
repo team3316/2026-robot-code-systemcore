@@ -1,0 +1,43 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Right trench intake to left bump"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Bump Cycle"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Bump to NZ"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z1",
+  "choreoAuto": false
+}

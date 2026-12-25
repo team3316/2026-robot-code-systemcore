@@ -1,0 +1,202 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 8.821754966887418,
+        "y": 5.632185430463576
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 9.166178811671045,
+        "y": 5.850413765460674
+      },
+      "isLocked": false,
+      "linkedName": "Left fuel pile after collect - Z4"
+    },
+    {
+      "anchor": {
+        "x": 6.860545670225386,
+        "y": 7.427
+      },
+      "prevControl": {
+        "x": 7.664551011628428,
+        "y": 7.37910756729834
+      },
+      "nextControl": {
+        "x": 6.452247844333463,
+        "y": 7.451321201790325
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.565562913907285,
+        "y": 7.418129139072847
+      },
+      "prevControl": {
+        "x": 4.567176199791035,
+        "y": 7.39913625651057
+      },
+      "nextControl": {
+        "x": 2.8984510803798886,
+        "y": 7.430779107767014
+      },
+      "isLocked": false,
+      "linkedName": "Left trench after first collect - Z5"
+    },
+    {
+      "anchor": {
+        "x": 3.0302728351126933,
+        "y": 7.257378410438909
+      },
+      "prevControl": {
+        "x": 3.2592054241513644,
+        "y": 7.357826753760493
+      },
+      "nextControl": {
+        "x": 2.7127229934996637,
+        "y": 7.1180476334359355
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.7072140901517683,
+        "y": 7.257378410438909
+      },
+      "prevControl": {
+        "x": 1.8527056075285466,
+        "y": 7.425833045330411
+      },
+      "nextControl": {
+        "x": 0.3414015160117919,
+        "y": 7.203582443658998
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.5556583629893244,
+        "y": 5.98779359430605
+      },
+      "prevControl": {
+        "x": 0.6119168402070935,
+        "y": 7.019199009965152
+      },
+      "nextControl": {
+        "x": 0.52338078291815,
+        "y": 5.3960379596678525
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.345192603181657,
+        "y": 5.118808507658814
+      },
+      "prevControl": {
+        "x": 0.9740004323658413,
+        "y": 4.898245043836433
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 2.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 3.0,
+      "rotationDegrees": -50.0
+    },
+    {
+      "waypointRelativePos": 4.0,
+      "rotationDegrees": -41.12
+    },
+    {
+      "waypointRelativePos": 4.236234458259326,
+      "rotationDegrees": -90.0
+    },
+    {
+      "waypointRelativePos": 5.0,
+      "rotationDegrees": -90.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 2.2497187851518574,
+      "maxWaypointRelativePos": 5.0,
+      "constraints": {
+        "maxVelocity": 1.5,
+        "maxAcceleration": 1.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 1.5410573678289983,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    },
+    {
+      "name": "Moving Shoot",
+      "waypointRelativePos": 3.0,
+      "endWaypointRelativePos": 4.0,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Moving Shoot"
+        }
+      }
+    },
+    {
+      "name": "Set intake to intake(state) command",
+      "waypointRelativePos": 4.3,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": -18.149186706045477
+  },
+  "reversed": false,
+  "folder": "To shoot",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -70.0744193418158
+  },
+  "useDefaultConstraints": true
+}

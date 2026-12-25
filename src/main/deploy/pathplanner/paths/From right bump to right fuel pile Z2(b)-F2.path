@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.5722051282051295,
+        "y": 2.4768205128205136
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.8464440010590524,
+        "y": 2.4799819719574843
+      },
+      "isLocked": true,
+      "linkedName": "Right bump start"
+    },
+    {
+      "anchor": {
+        "x": 6.932756410256412,
+        "y": 2.4768205128205136
+      },
+      "prevControl": {
+        "x": 6.669543855064373,
+        "y": 2.4771326741295026
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "Right fuel pile from bump - Z2"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "From bump right",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

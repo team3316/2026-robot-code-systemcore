@@ -1,0 +1,192 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.6508112582781456,
+        "y": 6.880894039735099
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.825049668874172,
+        "y": 7.418129139072847
+      },
+      "isLocked": false,
+      "linkedName": "shoot pos first cycle "
+    },
+    {
+      "anchor": {
+        "x": 3.935819536423841,
+        "y": 7.43625
+      },
+      "prevControl": {
+        "x": 3.589173620328383,
+        "y": 7.45233550072723
+      },
+      "nextControl": {
+        "x": 4.282465452519299,
+        "y": 7.42016449927277
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.788973509933775,
+        "y": 7.43625
+      },
+      "prevControl": {
+        "x": 6.113799668874171,
+        "y": 7.447168874172185
+      },
+      "nextControl": {
+        "x": 7.657055673302396,
+        "y": 7.422211423063926
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.6166059602649,
+        "y": 6.343658940397351
+      },
+      "prevControl": {
+        "x": 7.602086092715233,
+        "y": 7.3019701986754955
+      },
+      "nextControl": {
+        "x": 7.6361863149472065,
+        "y": 5.051355531365042
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.888741721854305,
+        "y": 5.545066225165563
+      },
+      "prevControl": {
+        "x": 6.4564730022203864,
+        "y": 5.560836538509065
+      },
+      "nextControl": {
+        "x": 5.366026490066226,
+        "y": 5.530546357615894
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.369544701986755,
+        "y": 5.545066225165563
+      },
+      "prevControl": {
+        "x": 4.0519784768211915,
+        "y": 5.545066225165563
+      },
+      "nextControl": {
+        "x": 3.119544701986755,
+        "y": 5.545066225165563
+      },
+      "isLocked": false,
+      "linkedName": "Next to hub from NZ after second collect - F3"
+    },
+    {
+      "anchor": {
+        "x": 3.2098261589403974,
+        "y": 5.828203642384105
+      },
+      "prevControl": {
+        "x": 3.01460895657964,
+        "y": 5.672029880495499
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 2.6193282262817124,
+      "rotationDegrees": -90.0
+    },
+    {
+      "waypointRelativePos": 3.6741308190925444,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 4.010017678255791,
+      "rotationDegrees": -135.0
+    },
+    {
+      "waypointRelativePos": 5,
+      "rotationDegrees": -135.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 2.7294520547945353,
+      "maxWaypointRelativePos": 4.0,
+      "constraints": {
+        "maxVelocity": 2.0,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Set intake to intake(state) command",
+      "waypointRelativePos": 1.5904109589041004,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Set intake to intake(state) command"
+        }
+      }
+    },
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 4.6150684931506945,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -51.42691586663227
+  },
+  "reversed": false,
+  "folder": "From trench left",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -55.33549411468666
+  },
+  "useDefaultConstraints": true
+}

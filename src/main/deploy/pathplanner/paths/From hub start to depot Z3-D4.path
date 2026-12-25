@@ -1,0 +1,123 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.6359159663865555,
+        "y": 4.035
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.448456502545282,
+        "y": 4.200405409271712
+      },
+      "isLocked": false,
+      "linkedName": "Hub start Z3"
+    },
+    {
+      "anchor": {
+        "x": 0.7853445378151267,
+        "y": 6.016680672268908
+      },
+      "prevControl": {
+        "x": 1.6817332100028888,
+        "y": 6.025735103301109
+      },
+      "nextControl": {
+        "x": 0.03078151260504247,
+        "y": 6.009058823529411
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.7456974789915973,
+        "y": 5.079193277310924
+      },
+      "prevControl": {
+        "x": 1.2274679705455607,
+        "y": 5.4299947907205475
+      },
+      "nextControl": {
+        "x": 2.2411176470588243,
+        "y": 4.7438319327731095
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.149655462184875,
+        "y": 4.035
+      },
+      "prevControl": {
+        "x": 2.24873949579832,
+        "y": 4.461823529411764
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "depot back - D4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0.84769736842106,
+      "maxWaypointRelativePos": 1.5621710526315966,
+      "constraints": {
+        "maxVelocity": 1.5,
+        "maxAcceleration": 8.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Open intake command",
+      "waypointRelativePos": 0.5,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Open intake command"
+        }
+      }
+    },
+    {
+      "name": "Set intake to intake(state) command",
+      "waypointRelativePos": 0.7546052631578914,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Set intake to intake(state) command"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "From hub",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

@@ -1,0 +1,167 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.375172004744959,
+        "y": 7.504839857651245
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.752967289655417,
+        "y": 7.558867490488838
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.408731092436977,
+        "y": 6.923680672268909
+      },
+      "prevControl": {
+        "x": 7.279691288180645,
+        "y": 7.137803835232395
+      },
+      "nextControl": {
+        "x": 7.797330344446101,
+        "y": 6.27885560108274
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.056588235294118,
+        "y": 4.827672268907563
+      },
+      "prevControl": {
+        "x": 8.25017820526799,
+        "y": 5.17843223919764
+      },
+      "nextControl": {
+        "x": 7.879635622821375,
+        "y": 4.507057037126351
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.6160588235294115,
+        "y": 4.980109243697479
+      },
+      "prevControl": {
+        "x": 7.595148368036973,
+        "y": 4.51077851896751
+      },
+      "nextControl": {
+        "x": 4.438255039701752,
+        "y": 6.024048721876242
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.78875,
+        "y": 5.6394453642384095
+      },
+      "prevControl": {
+        "x": 2.5452412804473616,
+        "y": 5.582845863341011
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "REVD shoot left bump"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 2.0,
+      "rotationDegrees": -70.0
+    },
+    {
+      "waypointRelativePos": 3.0,
+      "rotationDegrees": 144.68878656036682
+    },
+    {
+      "waypointRelativePos": 3.128966521106261,
+      "rotationDegrees": 90.0
+    },
+    {
+      "waypointRelativePos": 3.6739446870451213,
+      "rotationDegrees": 90.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.0,
+      "maxWaypointRelativePos": 2.667105263157882,
+      "constraints": {
+        "maxVelocity": 2.5,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Open intake command",
+      "waypointRelativePos": 0.0,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Open intake command"
+        }
+      }
+    },
+    {
+      "name": "start intake",
+      "waypointRelativePos": 0.5,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Set intake to intake(state) command"
+        }
+      }
+    },
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 3.1723684210526666,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.7,
+    "maxAcceleration": 8.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 1.0,
+    "rotation": 137.548
+  },
+  "reversed": false,
+  "folder": "From trench left",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "useDefaultConstraints": false
+}

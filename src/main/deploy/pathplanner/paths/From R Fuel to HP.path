@@ -1,0 +1,156 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.904218487394959,
+        "y": 2.495386554621848
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.9183125449288383,
+        "y": 1.4027061629889759
+      },
+      "isLocked": false,
+      "linkedName": "Right fuel pile"
+    },
+    {
+      "anchor": {
+        "x": 7.007328091806919,
+        "y": 0.7821431812202797
+      },
+      "prevControl": {
+        "x": 7.800121050471831,
+        "y": 1.1027057620286531
+      },
+      "nextControl": {
+        "x": 6.441506949362606,
+        "y": 0.5533557232648729
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.2059665827165573,
+        "y": 0.697267338267543
+      },
+      "prevControl": {
+        "x": 3.4492071994891265,
+        "y": 0.63952651776679
+      },
+      "nextControl": {
+        "x": 2.962725965943988,
+        "y": 0.7550081587682959
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.3405566330130259,
+        "y": 0.697267338267543
+      },
+      "prevControl": {
+        "x": 1.7857868306867428,
+        "y": 0.6011766341381678
+      },
+      "nextControl": {
+        "x": 0.7891896376631682,
+        "y": 0.8162647537476416
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.6004763301168559,
+        "y": 0.6476508830559498
+      },
+      "prevControl": {
+        "x": 0.8660618191042566,
+        "y": 0.6106098695534957
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.0,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 1.8107470986460346,
+      "rotationDegrees": 0.0
+    },
+    {
+      "waypointRelativePos": 1.901293520309478,
+      "rotationDegrees": 57.04457850138264
+    },
+    {
+      "waypointRelativePos": 3.0,
+      "rotationDegrees": 34.85238570697239
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.8293735730593608,
+      "maxWaypointRelativePos": 3.0,
+      "constraints": {
+        "maxVelocity": 1.0,
+        "maxAcceleration": 1.5,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 200.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Spin Up Shooter",
+      "waypointRelativePos": 1.3024246139399023,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Spin Up Shooter"
+        }
+      }
+    },
+    {
+      "name": "Moving Shoot",
+      "waypointRelativePos": 1.9033247716894992,
+      "endWaypointRelativePos": 3.0,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Moving Shoot"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 4.0,
+    "maxAcceleration": 5.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": "From NZ",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -137.802
+  },
+  "useDefaultConstraints": false
+}

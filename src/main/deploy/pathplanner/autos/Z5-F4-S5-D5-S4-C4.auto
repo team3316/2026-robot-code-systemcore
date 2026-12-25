@@ -1,0 +1,37 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From start trench left to fuel pile left Z5 - F4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "From F4 Shoot To Depot"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Static shoot command"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Auto climb command"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Z5",
+  "choreoAuto": false
+}
