@@ -7,7 +7,6 @@
 
 package frc.robot.constants;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
 import org.wpilib.fields.Field;
 import org.wpilib.math.geometry.Pose2d;
 import org.wpilib.math.geometry.Translation2d;
@@ -16,8 +15,6 @@ import org.wpilib.math.util.UnitConversions;
 import org.wpilib.system.Filesystem;
 import java.io.IOException;
 import java.nio.file.Path;
-import lombok.Getter;
-import lombok.RequiredArgsConstructor;
 
 /**
  * Contains information for location of field element and other useful reference points.
